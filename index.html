@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenNotes | Smart Popup Reminders</title>
+    <meta name="description" content="A premium, sleek popup notes app with smart reminders to keep you on track.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#6366f1">
+</head>
+<body>
+    <div class="app-container">
+        <div class="glass-card">
+            <header>
+                <h1>ZenNotes</h1>
+                <p class="subtitle">Your thoughts, organized.</p>
+            </header>
+
+            <div class="input-section">
+                <div class="input-group">
+                    <input type="text" id="noteInput" placeholder="What's on your mind?" autocomplete="off">
+                    <div class="reminder-controls">
+                        <input type="datetime-local" id="reminderTime" title="Set a reminder">
+                        <button id="addBtn" class="primary-btn">
+                            <span class="icon">+</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="reminders">Reminders</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <div class="notes-container" id="notesList">
+                <!-- Notes will be injected here -->
+                <div class="empty-state">
+                    <p>No notes yet. Add one above!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

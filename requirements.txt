@@ -1,0 +1,9 @@
+# Note: This is a Node.js/Electron project. 
+# Standard dependencies are managed via package.json using `npm install`.
+
+# System Requirements:
+Node.js >= 16.0.0
+npm >= 8.0.0
+
+# Optional tools for building/modifying icons:
+Python >= 3.0 (with Pillow library, if you wish to rebuild the icon.ico from icon.png)
